@@ -44,22 +44,20 @@ Model memprediksi **IPK Akhir (`IPK_Akhir`)** berdasarkan **IP Semester 1 sampai
 
 ```mermaid
 flowchart TB
-    subgraph TRAIN["TAHAP PELATIHAN (Google Colab)"]
-        direction TB
+    subgraph TRAIN["TAHAP PELATIHAN - Google Colab"]
         A[("Dataset Alumni<br/>IPS1, IPS2, IPS3, IPK_Akhir")] --> B["Train-Test Split<br/>80% : 20%"]
-        B -->|"fit()"| C["Pipeline<br/>StandardScaler + LinearRegression"]
+        B -->|fit| C["Pipeline<br/>StandardScaler + LinearRegression"]
     end
 
-    C -->|"joblib.dump()"| M[/"model_ipk_pipeline.pkl"/]
+    C -->|joblib.dump| M["model_ipk_pipeline.pkl"]
 
-    subgraph INFER["TAHAP INFERENSI (Aplikasi Streamlit)"]
-        direction TB
-        D["Input Pengguna<br/>IPS1, IPS2, IPS3"] --> E["Validasi Input<br/>& Penanganan Error"]
-        E -->|"DataFrame sesuai urutan fitur"| F["Pipeline.predict()"]
+    subgraph INFER["TAHAP INFERENSI - Aplikasi Streamlit"]
+        D["Input Pengguna<br/>IPS1, IPS2, IPS3"] --> E["Validasi Input<br/>dan Penanganan Error"]
+        E -->|DataFrame sesuai urutan fitur| F["Pipeline.predict"]
         F --> G["Output<br/>IPK, Predikat, Grafik Batang"]
     end
 
-    M -->|"joblib.load()"| F
+    M -->|joblib.load| F
 ```
 
 ---
