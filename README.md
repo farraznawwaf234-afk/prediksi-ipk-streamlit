@@ -9,7 +9,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Pandas](https://img.shields.io/badge/pandas-2.2.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 
-[🚀 **Live Demo**](https://prediksi-ipk-streamlit.streamlit.app) · [📊 **Dataset & Model**](#-dataset--model) · [🛠️ **Instalasi Lokal**](#️-instalasi--menjalankan-lokal)
+[🚀 **Live Demo**](https://prediksi-ipk.streamlit.app) · [📊 **Dataset & Model**](#-dataset--model) · [🛠️ **Instalasi Lokal**](#️-instalasi--menjalankan-lokal)
 
 </div>
 
